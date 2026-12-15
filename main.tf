@@ -1,7 +1,7 @@
 locals {
   // Default to the namespaces we know most people monitor on.
   // Add more if we have missed some key monitors
-  default_namespaces = ["AWS/SQS", "AWS/ApplicationELB", "AWS/ApiGateway", "AWS/ECS"]
+  default_namespaces = ["AWS/SQS", "AWS/ApplicationELB", "AWS/ApiGateway", "AWS/ECS", "AWS/Lambda"]
 
   // Ugly expression, but wasn't easy to make it pretty
   // 1. When metrics_to_include != null => Always use that
